@@ -1,6 +1,21 @@
 {
   "projects": [
     {
+      "name": "Bipedal Robot: from CAD to LiDAR 3D Mapping in 3 Days | NVIDIA Isaac Sim & Isaac Lab",
+      "description": "A bipedal robot designed in code, trained to walk with reinforcement learning in NVIDIA Isaac Lab, then given a LiDAR to map a house. All footage is simulation.\n\nLiDAR and mapping: a simulated 360 x 59 degree sensor (200k points/s) on the robot's nose fills a 5 cm voxel map while the robot walks through a two-storey house and up a spiral staircase. The legs walk on that map rather than on the simulator's ideal ground sensor. Room dimensions measured from the map are within 5 mm of the true house, and all 17 spiral steps are found.\n\nConcept CAD, animation rig, learning to walk (PPO), all-terrain policy, photoreal renders, camera tracking, spiral staircase, house tour, LiDAR 3D mapping.",
+      "thumbnail": "media/thumb_cassie_showcase.jpg",
+      "youtubeUrl": "A7_TzROY-O4",
+      "technologies": [
+        "NVIDIA Isaac Sim",
+        "Isaac Lab",
+        "Reinforcement Learning",
+        "LiDAR",
+        "Blender"
+      ],
+      "projectUrl": "",
+      "sourceUrl": ""
+    },
+    {
       "name": "ATLAS 2.0 — Standing Up",
       "description": "ATLAS 2.0, my humanoid robot, standing up. Watch the full video on YouTube.",
       "thumbnail": "media/atlas2_standing_up_thumb.jpg",
@@ -132,6 +147,34 @@
       {
         "name": "Simulation & CAD",
         "items": [
+          {
+            "title": "Bipedal Robot: from CAD to LiDAR 3D Mapping in 3 Days",
+            "description": "A bipedal robot designed in code, trained to walk with reinforcement learning in NVIDIA Isaac Lab, then given a LiDAR to map a house. All footage is simulation.\n\nLiDAR and mapping: a simulated 360 x 59 degree sensor (200k points/s) on the robot's nose fills a 5 cm voxel map while the robot walks through a two-storey house and up a spiral staircase. The legs walk on that map rather than on the simulator's ideal ground sensor. Room dimensions measured from the map are within 5 mm of the true house, and all 17 spiral steps are found.\n\nConcept CAD, animation rig, learning to walk (PPO), all-terrain policy, photoreal renders, camera tracking, spiral staircase, house tour, LiDAR 3D mapping.",
+            "imageUrl": "media/cassie-showcase.mp4",
+            "imageBase64": null,
+            "additionalImages": [
+              {
+                "imageUrl": "media/cassie-lidar-mapping.gif",
+                "imageBase64": null
+              },
+              {
+                "imageUrl": "media/cassie-lidar-hero.mp4",
+                "imageBase64": null
+              },
+              {
+                "imageUrl": "media/cassie-lidar-map.jpg",
+                "imageBase64": null
+              },
+              {
+                "imageUrl": "media/cassie-photoreal.jpg",
+                "imageBase64": null
+              },
+              {
+                "imageUrl": "media/cassie-showcase.jpg",
+                "imageBase64": null
+              }
+            ]
+          },
           {
             "title": "Red Bull Racing Robot — Transform, Corner, Jump",
             "description": "Wheeled-legged robot rendered in a dark studio: standing on two wheels, transforming to all fours, cornering with all wheels planted, then launching off the Red Bull ramp into the Skynet net.",
@@ -526,6 +569,10 @@
     "description": "Robotics & Reinforcement Learning"
   },
   "heroSlideshow": [
+    {
+      "imageUrl": "media/cassie-lidar-hero.mp4",
+      "imageBase64": null
+    },
     {
       "imageUrl": "media/c4e8a1d7f203.mp4",
       "imageBase64": null
